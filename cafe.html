@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>WELCOME TO Cafe</title>
+  <link rel="stylesheet" href="cafe.css" />
+</head>
+<body>
+  <header>
+    <header>
+        <img src="https://thumbs.dreamstime.com/b/steamy-hot-chocolate-logo-design-340394214.jpg" alt="Cafe Logo" style="height: 60px; margin-bottom: 10px;" />
+        <h1>welcome to sachin Café </h1>
+      </header>
+      
+  </header>
+
+  <section class="table-booking">
+    <h2>Table Booking (QR Enabled)</h2>
+    <div class="tables" id="tables"></div>
+  </section>
+
+  <div class="popup-overlay" id="popupOverlay">
+    <div class="popup">
+      <p id="popupText"></p>
+      <button onclick="confirmBooking()">Confirm</button>
+      <button onclick="closePopup()">Cancel</button>
+    </div>
+  </div>
+
+  <div class="popup-overlay" id="orderConfirmOverlay">
+    <div class="popup">
+      <p id="orderPopupText"></p>
+      <label for="orderQuantity">Quantity:</label>
+      <input type="number" id="orderQuantity" value="1" min="1" style="width: 60px; margin: 10px;" />
+      <br />
+      <button onclick="confirmOrder()">Confirm</button>
+      <button onclick="closeOrderPopup()">Cancel</button>
+    </div>
+  </div>
+
+  <section class="dashboard">
+    <div class="card"><h3>Total Orders</h3><p id="order-count">0</p></div>
+    <div class="card"><h3>Menu Items</h3><p id="menu-count">0</p></div>
+  </section>
+
+  <section class="menu">
+    <h2>Menu</h2>
+    <div class="menu-items" id="menu"></div>
+  </section>
+
+  <section class="orders">
+    <h2>Orders</h2>
+    <ul id="order-list"></ul>
+  </section>
+
+  <script src="cafe.js" defer></script>
+</body>
+</html>
